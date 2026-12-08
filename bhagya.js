@@ -132,7 +132,7 @@
   function renderBox(data, sel, en) {
     var t = en ? T.en : T.hi, names = en ? NAME_EN : NAME_HI;
     var chips = names.map(function (n, i) {
-      return '<button type="button" class="jb-chip' + (i === sel ? ' on' : '') + '" data-i="' + i + '" aria-pressed="' + (i === sel) + '"><span>' + esc(n.charAt(0)) + '</span>' + esc(n) + '</button>';
+      return '<button type="button" class="jb-chip' + (i === sel ? ' on' : '') + '" data-i="' + i + '" aria-pressed="' + (i === sel) + '"><span aria-hidden="true">' + esc(n.charAt(0)) + '</span><em>' + esc(n) + '</em></button>';
     }).join('');
     return '<div class="jb-top"><h3>' + esc(t.title) + '</h3><small>' + esc(t.sub) + ' · ' + esc(L(data.panchang, 'line', en)) + '</small></div>' +
       '<input class="jb-q" type="search" autocomplete="off" placeholder="' + esc(t.search) + '" aria-label="' + esc(t.search) + '">' +
@@ -147,8 +147,11 @@
     '#jdr-bhagya .jb-top small{display:block;color:#6b7280;font-size:.8rem}' +
     '#jdr-bhagya .jb-q{width:100%;margin:10px 0 4px;padding:10px 12px;border:1px solid #d1d5db;border-radius:10px;font-size:1rem;background:#fff;color:#111}' +
     '#jdr-bhagya .jb-hint{font-size:.85rem;color:#92400e;min-height:1.2em}' +
-    '#jdr-bhagya .jb-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:6px;margin:6px 0}' +
-    '#jdr-bhagya .jb-chip{display:flex;align-items:center;gap:6px;min-height:44px;padding:4px 8px;border:1px solid #fcd34d;border-radius:999px;background:#fff;color:#1f2937;font-size:.85rem;cursor:pointer;touch-action:manipulation}' +
+    '#jdr-bhagya{max-width:100%;overflow-x:hidden}#jdr-bhagya .jb-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0;width:100%}' +
+    '#jdr-bhagya.jb-c4 .jb-chips{grid-template-columns:repeat(4,minmax(0,1fr))}#jdr-bhagya.jb-c6 .jb-chips{grid-template-columns:repeat(6,minmax(0,1fr))}' +
+    '#jdr-bhagya .jb-chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:58px;padding:5px 3px;border:1px solid #fcd34d;border-radius:14px;background:#fff;color:#1f2937;font-size:.82rem;line-height:1.15;text-align:center;cursor:pointer;touch-action:manipulation;font-family:inherit}' +
+    '#jdr-bhagya .jb-chip em{font-style:normal;display:block;max-width:100%;overflow-wrap:anywhere;word-break:break-word;hyphens:auto}' +
+    '#jdr-bhagya .jb-sk{height:388px;border-radius:10px;background:linear-gradient(90deg,#fdf6e3,#fffbf2,#fdf6e3)}' +
     '#jdr-bhagya .jb-chip span{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fde68a;color:#7c2d12;font-weight:700;flex:none}' +
     '#jdr-bhagya .jb-chip.on{background:#7c2d12;color:#fff;border-color:#7c2d12}#jdr-bhagya .jb-chip.on span{background:#fff}' +
     '#jdr-bhagya .jb-card{margin-top:8px;padding:12px;border-radius:12px;background:#fff;border:1px solid #f3e8d2}#jdr-bhagya .jb-card p{margin:.4em 0}' +
@@ -171,6 +174,8 @@
     }
     draw(false);
     box.classList.add('jb-ready');
+    function cols() { var w = box.clientWidth || 0; box.classList.toggle('jb-c6', w >= 640); box.classList.toggle('jb-c4', w >= 430 && w < 640); }
+    cols(); try { window.addEventListener('resize', cols); } catch (e) {}
     box.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('.jb-chip') : null; if (!b) return;
       sel = +b.getAttribute('data-i'); setCookie(sel);
@@ -193,24 +198,34 @@
     });
   }
 
+  function kill(box) { var w = document.getElementById('jdr-bhagya-wrap'); var n = (w && w.contains(box)) ? w : box; if (n.parentNode) n.parentNode.removeChild(n); }
   function load(box) {
+    if (box.getAttribute('data-jb-load')) return; box.setAttribute('data-jb-load', '1');
     var url = BASE + istDate() + '.json';
-    var done = false, timer = setTimeout(function () { if (!done) { done = true; box.parentNode && box.parentNode.removeChild(box); } }, 8000);
+    var done = false, timer = setTimeout(function () { if (!done) { done = true; kill(box); } }, 8000);
     fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
       if (done) return; done = true; clearTimeout(timer);
       if (!d || !d.rashis || d.rashis.length !== 12 || d.date !== istDate()) throw 0;
       mount(box, d);
-    }).catch(function () { if (!done) { done = true; clearTimeout(timer); } box.parentNode && box.parentNode.removeChild(box); });
+    }).catch(function () { if (!done) { done = true; clearTimeout(timer); } kill(box); });
   }
 
   function init() {
     var box = document.getElementById('jdr-bhagya'); if (!box || box.getAttribute('data-jb')) return;
     box.setAttribute('data-jb', '1');
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load(box); } }, { rootMargin: '300px' });
+    // Placeholder child at once: the theme's loader removes a still-EMPTY box after 10 s, which killed
+    // the box whenever it was below the fold (lazy load had not started yet).
+    if (!box.firstChild) box.innerHTML = '<div class="jb-sk" aria-hidden="true"></div>';
+    var go = function () { load(box); };
+    var wide = false; try { wide = window.matchMedia && window.matchMedia('(min-width:1024px)').matches; } catch (e) {}
+    if (wide || !('IntersectionObserver' in window)) {
+      if (window.requestIdleCallback) window.requestIdleCallback(go, { timeout: 1200 }); else setTimeout(go, 300);
+    } else {
+      var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '600px 0px' });
       io.observe(box);
-    } else setTimeout(function () { load(box); }, 1500);
+      setTimeout(go, 6000); // fallback: never leave the box waiting forever
+    }
   }
 
   var api = { nameToRashi: nameToRashi, istDate: istDate, esc: esc, renderBox: renderBox, renderCard: renderCard, siteEN: siteEN, IDS: IDS };
