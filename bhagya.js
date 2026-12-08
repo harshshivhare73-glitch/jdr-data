@@ -104,7 +104,7 @@
 
   function istDate(now) { var d = new Date((now || Date.now()) + 330 * 60000); return d.toISOString().slice(0, 10); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function siteEN() { try { if (/translate\.goog$/.test(location.hostname)) return true; if (/(^|[?&])jdr_lang=en/.test(location.search)) return true; if (/(^|;\s*)googtrans=\/hi\/en/.test(document.cookie)) return true; if (/(^|;\s*)jdr_lang=en/.test(document.cookie)) return true; } catch (e) {} return /^en/i.test((typeof document !== 'undefined' && document.documentElement.lang) || ''); }
+  function siteEN() { try { var R_=document.documentElement;if(R_&&R_.classList&&R_.classList.contains('jdr-js'))return R_.classList.contains('jdr-en');if (/translate\.goog$/.test(location.hostname)) return true; if (/(^|[?&])jdr_lang=en/.test(location.search)) return true; if (/(^|;\s*)googtrans=\/hi\/en/.test(document.cookie)) return true; if (/(^|;\s*)jdr_lang=en/.test(document.cookie)) return true; } catch (e) {} return /^en/i.test((typeof document !== 'undefined' && document.documentElement.lang) || ''); }
 
   var T = {
     hi: { title: 'भाग्य चक्र', sub: 'आज का राशिफल', search: 'अपने नाम का पहला अक्षर लिखें', pick: 'अपनी राशि चुनें', many: 'इनमें से अपनी राशि चुनें:', none: 'राशि नहीं मिली। ऊपर से अपनी राशि चुनें।', letters: 'नाम के अक्षर', day: 'आज का दिन', avoid: 'किससे बचें', upay: 'उपाय', colour: 'शुभ रंग', number: 'शुभ अंक', luck: 'भाग्य साथ' },

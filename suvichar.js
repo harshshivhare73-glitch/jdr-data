@@ -31,7 +31,7 @@
       out+='<div class="jdr-sv-cr">'+(page?'<a href="'+esc(page)+'" target="_blank" rel="noopener nofollow">'+cr+'</a>':cr)+'</div>';}
     return out+'</div></div>';
   }
-  function siteEN(){try{if(/translate\.goog$/.test(location.hostname))return true;if(/(^|[?&])jdr_lang=en/.test(location.search))return true;if(/(^|;\s*)googtrans=\/hi\/en/.test(document.cookie))return true;if(/(^|;\s*)jdr_lang=en/.test(document.cookie))return true;}catch(e){}return /^en/i.test(document.documentElement.lang||'');}
+  function siteEN(){try{var R_=document.documentElement;if(R_&&R_.classList&&R_.classList.contains('jdr-js'))return R_.classList.contains('jdr-en');if(/translate\.goog$/.test(location.hostname))return true;if(/(^|[?&])jdr_lang=en/.test(location.search))return true;if(/(^|;\s*)googtrans=\/hi\/en/.test(document.cookie))return true;if(/(^|;\s*)jdr_lang=en/.test(document.cookie))return true;}catch(e){}return /^en/i.test(document.documentElement.lang||'');}
   function init(){
     var box=document.getElementById('jdr-suvichar');if(!box||!window.fetch)return;
     function off(){box.hidden=true;box.className+=' off';}
