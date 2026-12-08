@@ -1,0 +1,31 @@
+name: Update rates.json
+on:
+  schedule:
+    - cron: "0 5 * * *"     # ~10:30 IST
+    - cron: "30 11 * * *"   # ~17:00 IST
+    - cron: "30 16 * * *"   # ~22:00 IST (after ECB publishes ~16:00 CET)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: rates
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch rates
+        run: python3 scripts/fetch_rates.py
+      - name: Commit if changed
+        run: |
+          git config user.name "jdr-rates-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rates.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Update rates $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
