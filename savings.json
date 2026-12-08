@@ -1,0 +1,18 @@
+{
+  "_note": "Small-savings rates change only once a quarter. Update this file after each Ministry of Finance (Dept. of Economic Affairs) quarterly notification (usually last working day of Mar/Jun/Sep/Dec). Strip hides this part automatically after valid_to.",
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31",
+  "source_hi": "वित्त मंत्रालय (आर्थिक कार्य विभाग)",
+  "source_en": "Ministry of Finance (Dept. of Economic Affairs)",
+  "source_url": "",
+  "rates": [
+    {"id": "nsc",  "hi": "NSC",                 "en": "NSC",                "pct": 7.7},
+    {"id": "ppf",  "hi": "PPF",                 "en": "PPF",                "pct": 7.1},
+    {"id": "ssy",  "hi": "सुकन्या समृद्धि",       "en": "Sukanya Samriddhi",  "pct": 8.2},
+    {"id": "kvp",  "hi": "किसान विकास पत्र",      "en": "Kisan Vikas Patra",  "pct": 7.5},
+    {"id": "scss", "hi": "वरिष्ठ नागरिक बचत",     "en": "Senior Citizen Savings", "pct": 8.2},
+    {"id": "td5",  "hi": "डाकघर FD (5 साल)",     "en": "Post Office FD (5 yr)", "pct": 7.5},
+    {"id": "td1",  "hi": "डाकघर FD (1 साल)",     "en": "Post Office FD (1 yr)", "pct": 6.9},
+    {"id": "mis",  "hi": "मासिक आय योजना",       "en": "Monthly Income Scheme", "pct": 7.4}
+  ]
+}
