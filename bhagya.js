@@ -237,12 +237,15 @@
   function load(box) {
     if (box.getAttribute('data-jb-load')) return; box.setAttribute('data-jb-load', '1');
     var url = BASE + istDate() + '.json';
-    var done = false, timer = setTimeout(function () { if (!done) { done = true; kill(box); } }, 8000);
-    fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
-      if (done) return; done = true; clearTimeout(timer);
-      if (!d || !d.rashis || d.rashis.length !== 12 || d.date !== istDate()) throw 0;
-      mount(box, d);
-    }).catch(function () { if (!done) { done = true; clearTimeout(timer); } kill(box); });
+    var done = false, tries = 0, timer = setTimeout(function () { if (!done) { done = true; kill(box); } }, 30000);
+    var get = function () { tries++;
+      fetch(url + (tries > 1 ? '?r=' + Date.now() : ''), { cache: tries > 1 ? 'reload' : 'default' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+        if (done) return;
+        if (!d || !d.rashis || d.rashis.length !== 12 || d.date !== istDate()) throw 0;
+        done = true; clearTimeout(timer); mount(box, d);
+      }).catch(function () { if (done) return; if (tries < 3) { setTimeout(get, 1500); return; } done = true; clearTimeout(timer); kill(box); });
+    };
+    get();
   }
 
   function init() {
@@ -254,7 +257,9 @@
     if (!box.firstChild) box.innerHTML = '<div class="jb-sk" aria-hidden="true"></div>';
     var go = function () { load(box); };
     var wide = false; try { wide = window.matchMedia && window.matchMedia('(min-width:1024px)').matches; } catch (e) {}
-    if (wide || !('IntersectionObserver' in window)) {
+    var inPanel = !!(box.closest && box.closest('#jdr-qp'));
+    if (inPanel) { go(); }
+    else if (wide || !('IntersectionObserver' in window)) {
       if (window.requestIdleCallback) window.requestIdleCallback(go, { timeout: 1200 }); else setTimeout(go, 300);
     } else {
       var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '600px 0px' });
