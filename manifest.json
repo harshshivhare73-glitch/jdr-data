@@ -1,0 +1,116 @@
+{
+ "bundle": "map-bundle-dp",
+ "created": "2026-12-09",
+ "source": "https://delhipolice.gov.in/telephonedirectory (Last Updated On: 04.11.2026)",
+ "files": {
+  "delhi-10.json": {
+   "bytes": 49144,
+   "sha256": "23a1e791a51790e5df1b49f32c476495385a686c8cc893ca691ba457c6cb2a81"
+  },
+  "delhi-10.json.gz": {
+   "bytes": 5025,
+   "sha256": "2c9f933551cfd4881060841588f19e5f8dc37ef0292906933d63a686a6192b7f"
+  },
+  "delhi-11.json": {
+   "bytes": 95863,
+   "sha256": "70963c82249d9bfc2b74cb89a14467602ddf0272586f186958aa2aa1936ff18e"
+  },
+  "delhi-11.json.gz": {
+   "bytes": 8265,
+   "sha256": "56a35f915504adc57d6dc97efe7cb4025afe8bf4f463e49a88d2d42873cddc9e"
+  },
+  "delhi-12.json": {
+   "bytes": 81604,
+   "sha256": "62d7f85463c5fa545aa1439da7ff188aaa45b851a59295e852cea57bd2aed30e"
+  },
+  "delhi-12.json.gz": {
+   "bytes": 7641,
+   "sha256": "f7fab6ba56f592aa3d7af57cd1aeb77742c6e5ab31b0f83fa4f8c82c7e6eae4e"
+  },
+  "delhi-13.json": {
+   "bytes": 156568,
+   "sha256": "2440fa1eae5d155670585e44aaa30011d78cc74195d066ec976e8874a22d901a"
+  },
+  "delhi-13.json.gz": {
+   "bytes": 11705,
+   "sha256": "9ef517e36b1c2059f17e8cf11f38de97b9e9128132ce9670c85c07c6da133dd4"
+  },
+  "delhi-14.json": {
+   "bytes": 128925,
+   "sha256": "8271a74b858a26be4edd130aab955f8a96c3b721105c36ef6ed7c20430ec1afa"
+  },
+  "delhi-14.json.gz": {
+   "bytes": 10365,
+   "sha256": "2fd0ad8b4cafc59b193e7265a4a0d16f2af02374333f57e0bc1c43cd15eee18d"
+  },
+  "delhi-2.json": {
+   "bytes": 65827,
+   "sha256": "8b4afdb0c04549bbc5fce43b355d7eeddf245f0fbb6c0dcfaa79497a8160e576"
+  },
+  "delhi-2.json.gz": {
+   "bytes": 6997,
+   "sha256": "205c1d9e9cfdeebf8ccb52c2c44eea8aed1d1e3521da1dc44545127fc5c86e8d"
+  },
+  "delhi-3.json": {
+   "bytes": 54605,
+   "sha256": "a3cc029dfc1ed2f9d52b81f9d03a26f3184ea1ef9869e4f75ab7a8fe5f6f8273"
+  },
+  "delhi-3.json.gz": {
+   "bytes": 5461,
+   "sha256": "dc738a4fdad81ac6a8b5334362b454bd78eb0594d7014742cdabf018cb69d0a2"
+  },
+  "delhi-4.json": {
+   "bytes": 113799,
+   "sha256": "fa5f8aff1d9d1baff40c5fefb0bdd106c8238e53fadb332413ea733fc535d61a"
+  },
+  "delhi-4.json.gz": {
+   "bytes": 9447,
+   "sha256": "a2df295a1a83cfe141c8e63e4d6cf6f601c9a527618e3805968a95df3a550e12"
+  },
+  "delhi-5.json": {
+   "bytes": 48738,
+   "sha256": "1ccc39366584ab232a626cc45300fb4b8e25ade9efd727387cee4aae1f56ad80"
+  },
+  "delhi-5.json.gz": {
+   "bytes": 5730,
+   "sha256": "4ee4dbc0430c83d1530c03827d3c0996ab5537e2b99809dbe32ef7389a9be572"
+  },
+  "delhi-6.json": {
+   "bytes": 77063,
+   "sha256": "f90015e6ff969dda934c3b58c8810c77ee7e6abbd1de98b7c9588c3d69aac347"
+  },
+  "delhi-6.json.gz": {
+   "bytes": 7565,
+   "sha256": "8b8135e8605230089abbbb05ee233e7ac3542037ae46690b6fe62bb80775d32b"
+  },
+  "delhi-7.json": {
+   "bytes": 152855,
+   "sha256": "390658f5bd0e71ef2995ef75fe5c519c759c6dfbad5332a55817a3275e2bcb83"
+  },
+  "delhi-7.json.gz": {
+   "bytes": 10833,
+   "sha256": "550719f03386586e8e06ee0f282ab95690b5035950e9a78fa25f7049cfba69c1"
+  },
+  "delhi-8.json": {
+   "bytes": 97324,
+   "sha256": "c0d1b7da1cf59e984dc5788baa404268e2459bcd73c175668182f47eca598db7"
+  },
+  "delhi-8.json.gz": {
+   "bytes": 9470,
+   "sha256": "b3732b45053f178b0499374d0ded0ef26113d11bf6ea34d336773e572c806935"
+  },
+  "delhi-9.json": {
+   "bytes": 47043,
+   "sha256": "4fad2a1cae757e51d9ab29319bd9b28eeaa5e8ca6ca9aafca8db48659cdb8214"
+  },
+  "delhi-9.json.gz": {
+   "bytes": 4831,
+   "sha256": "01f0d7bec27c462de2bc0cd7cbe7e7bf52ac2f4b4c86aa2a802cf00a652f5b03"
+  },
+  "map-page.js": {
+   "bytes": 96598,
+   "sha256": "d3c7581df655b204bee0633107387cd923b8869b88d4b2c959180b83375397c0"
+  }
+ },
+ "deletions": []
+}

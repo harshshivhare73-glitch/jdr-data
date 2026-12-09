@@ -1,0 +1,79 @@
+[
+ {
+  "why": "printed_for_two_stations",
+  "station": "Kamla Market",
+  "number": "011-23242020",
+  "also": [
+   "Chandni Mahal"
+  ]
+ },
+ {
+  "why": "printed_for_two_stations",
+  "station": "Chandni Mahal",
+  "number": "011-23242020",
+  "also": [
+   "Kamla Market"
+  ]
+ },
+ {
+  "why": "wrong_length",
+  "station": "North Avenue",
+  "number": "91-11-2309301"
+ },
+ {
+  "why": "truncated_on_page",
+  "station": "Ashok Vihar",
+  "number": "20871636"
+ },
+ {
+  "why": "wrong_length",
+  "station": "Aman Vihar",
+  "number": "275815456"
+ },
+ {
+  "why": "wrong_length",
+  "station": "R.K. Puram",
+  "number": "2616899"
+ },
+ {
+  "why": "printed_for_two_stations (also Janakpuri Metro)",
+  "station": "Janak Puri",
+  "number": "6828400579"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "station": "Sarai Rohilla Railway Station",
+  "number": "011-23961522",
+  "also": [
+   "Old Delhi Railway Station"
+  ]
+ },
+ {
+  "why": "printed_for_two_stations",
+  "station": "Old Delhi Railway Station",
+  "number": "011-23961522",
+  "also": [
+   "Sarai Rohilla Railway Station"
+  ]
+ },
+ {
+  "why": "printed_for_two_stations",
+  "station": "Janakpuri Metro",
+  "number": "6828400579",
+  "also": [
+   "Janak Puri (Email-ID view)"
+  ]
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "station": "Janakpuri Metro",
+  "email": "shometro.igia@delhipolice.gov.in",
+  "also": [
+   "IGI Airport Metro"
+  ]
+ },
+ {
+  "why": "no_contact_left_not_added",
+  "station": "Okhla Vihar Metro"
+ }
+]

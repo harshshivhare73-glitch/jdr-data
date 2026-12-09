@@ -1,0 +1,1647 @@
+{
+ "stats": {
+  "merged_into_existing": 137,
+  "added": 94,
+  "added|Old Delhi": 5,
+  "added|Central": 2,
+  "added|East": 12,
+  "added|West": 6,
+  "added|South West": 4,
+  "added|New Delhi": 11,
+  "added|Central North": 7,
+  "added|North": 8,
+  "added|Outer North": 4,
+  "added|North West": 13,
+  "added|South": 7,
+  "added|South East": 14,
+  "added|North East": 1,
+  "dropped_no_contact": 1,
+  "cyber_merged": 10,
+  "cyber_numbers_added": 13
+ },
+ "log": [
+  [
+   "merged",
+   "Anand Parbat",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-28762468",
+    "8766394947",
+    "011-28764807",
+    "9868081653",
+    "8750870435"
+   ]
+  ],
+  [
+   "merged",
+   "Patel Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "7065506701",
+    "011-25872637",
+    "9899816410"
+   ]
+  ],
+  [
+   "merged",
+   "Rajender Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-28742712",
+    "011-28744012",
+    "8750870431"
+   ]
+  ],
+  [
+   "merged",
+   "Karol Bagh",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-28726870",
+    "9971777827",
+    "8750870430"
+   ]
+  ],
+  [
+   "merged",
+   "DBG Road",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-23613252",
+    "011-23537374",
+    "9810285700"
+   ]
+  ],
+  [
+   "merged",
+   "Pahar Ganj",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-23524746",
+    "8750012525",
+    "9868592582",
+    "8750870427"
+   ]
+  ],
+  [
+   "merged",
+   "I.P. Estate",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-23370999",
+    "7669500377",
+    "8750870426"
+   ]
+  ],
+  [
+   "merged",
+   "Kamla Market",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-23230623",
+    "8750870424"
+   ]
+  ],
+  [
+   "merged",
+   "Chandni Mahal",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "8920349192"
+   ]
+  ],
+  [
+   "merged",
+   "Darya Ganj",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-23274683",
+    "9899949417",
+    "9999669971"
+   ]
+  ],
+  [
+   "merged",
+   "Hauz Qazi",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "9315704717",
+    "011-23212482",
+    "011-23210414",
+    "8750870425"
+   ]
+  ],
+  [
+   "merged",
+   "Nabi Karim",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "9211260428",
+    "011-23531734",
+    "9818420297",
+    "8750870428"
+   ]
+  ],
+  [
+   "merged",
+   "Parsad Nagar (also printed \"Parshad Nagar\")",
+   "delhi.x6-extra.json",
+   "Delhi|Central",
+   [
+    "011-25751048",
+    "011-25725652",
+    "9971391344",
+    "8750870432"
+   ]
+  ],
+  [
+   "merged",
+   "Kalyanpuri",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22772287",
+    "011-22772251",
+    "8750871830"
+   ]
+  ],
+  [
+   "merged",
+   "Shakarpur",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22011081",
+    "011-22011082",
+    "8750870623"
+   ]
+  ],
+  [
+   "merged",
+   "Preet Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22509966",
+    "011-22510291",
+    "8750870621"
+   ]
+  ],
+  [
+   "merged",
+   "Baba Haridas Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25315302",
+    "011-25315311",
+    "8750871028",
+    "9818523733"
+   ]
+  ],
+  [
+   "merged",
+   "Chhawla",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25316300",
+    "011-25316100",
+    "8750871631",
+    "8750871031"
+   ]
+  ],
+  [
+   "merged",
+   "Jaffarpur Kalan",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-28014100",
+    "011-25318081",
+    "8750871030"
+   ]
+  ],
+  [
+   "merged",
+   "Jaffarpur Kalan",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-28014100",
+    "011-25318081",
+    "8750871030"
+   ]
+  ],
+  [
+   "merged",
+   "Dabri",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25635178",
+    "8750871024"
+   ]
+  ],
+  [
+   "merged",
+   "Dabri",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25635178",
+    "8750871024"
+   ]
+  ],
+  [
+   "merged",
+   "Najafgarh",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25016200",
+    "8750871027"
+   ]
+  ],
+  [
+   "merged",
+   "Najafgarh",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25016200",
+    "8750871027"
+   ]
+  ],
+  [
+   "merged",
+   "Dwarka South",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25089336",
+    "011-25089326",
+    "8750871023"
+   ]
+  ],
+  [
+   "merged",
+   "Dwarka Sector 23",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-28051584",
+    "011-28051585",
+    "8750871021",
+    "8750571021"
+   ]
+  ],
+  [
+   "merged",
+   "Dwarka North",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-28031878",
+    "8750871022"
+   ]
+  ],
+  [
+   "merged",
+   "Uttam Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-20893118",
+    "8750871026",
+    "9818618969"
+   ]
+  ],
+  [
+   "merged",
+   "Tughlak Road",
+   "delhi.x6-extra.json",
+   "Delhi|New Delhi",
+   [
+    "011-23012100",
+    "011-23015422",
+    "011-23014878",
+    "8750870524"
+   ]
+  ],
+  [
+   "merged",
+   "Parliament Street",
+   "delhi.x6-extra.json",
+   "Delhi|New Delhi",
+   [
+    "011-23361100",
+    "011-23342700",
+    "011-23341679",
+    "8750870521"
+   ]
+  ],
+  [
+   "merged",
+   "Tilak Marg",
+   "delhi.x6-extra.json",
+   "Delhi|New Delhi",
+   [
+    "011-23382100",
+    "011-23385571",
+    "8750870526"
+   ]
+  ],
+  [
+   "merged",
+   "Mandir Marg",
+   "delhi.x6-extra.json",
+   "Delhi|New Delhi",
+   [
+    "011-23366730",
+    "011-23341680",
+    "8750870522"
+   ]
+  ],
+  [
+   "merged",
+   "Kashmere Gate",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23917100",
+    "011-23967889",
+    "011-23968730",
+    "8750870123"
+   ]
+  ],
+  [
+   "merged",
+   "Roop Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23844632",
+    "011-23849120",
+    "8750870129"
+   ]
+  ],
+  [
+   "merged",
+   "Sarai Rohilla",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23691106",
+    "011-23693611",
+    "8750870133"
+   ]
+  ],
+  [
+   "merged",
+   "Lahori Gate",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23953776",
+    "011-23958234",
+    "8750870122"
+   ]
+  ],
+  [
+   "merged",
+   "Kotwali",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23977100",
+    "011-23921740",
+    "011-23953442",
+    "8750870121"
+   ]
+  ],
+  [
+   "merged",
+   "Subzi Mandi",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23823161",
+    "011-23827100",
+    "8750870126"
+   ]
+  ],
+  [
+   "merged",
+   "Bara Hindu Rao",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23529707",
+    "011-23528060",
+    "8750870125"
+   ]
+  ],
+  [
+   "merged",
+   "Timar Pur",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23812734",
+    "011-23814421",
+    "8750870130"
+   ]
+  ],
+  [
+   "merged",
+   "Maurice Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-27666332",
+    "011-27667178",
+    "8750870128"
+   ]
+  ],
+  [
+   "merged",
+   "Civil Lines",
+   "delhi.x6-extra.json",
+   "Delhi|North",
+   [
+    "011-23815444",
+    "011-23810633",
+    "8750870127"
+   ]
+  ],
+  [
+   "merged",
+   "Ashok Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27242917",
+    "011-27151317",
+    "011-20871688",
+    "8750870221"
+   ]
+  ],
+  [
+   "merged",
+   "Keshav Puram",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27181325",
+    "011-27151723",
+    "011-27195810",
+    "8750870223"
+   ]
+  ],
+  [
+   "merged",
+   "Jahangir Puri",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27636000",
+    "011-27631600",
+    "8750870228"
+   ]
+  ],
+  [
+   "merged",
+   "Shalimar Bagh",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27495198",
+    "011-27495527",
+    "8750870226"
+   ]
+  ],
+  [
+   "merged",
+   "Adarsh Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27674452",
+    "011-27672452",
+    "8750870229"
+   ]
+  ],
+  [
+   "merged",
+   "Model Town",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27459202",
+    "011-27120032",
+    "011-27456072",
+    "011-27461963",
+    "011-27459201",
+    "8750870230"
+   ]
+  ],
+  [
+   "merged",
+   "Shastri Park",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870723",
+    "011-22170120",
+    "011-22170106"
+   ]
+  ],
+  [
+   "merged",
+   "Harsh Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22342074",
+    "011-22342073",
+    "8750870734"
+   ]
+  ],
+  [
+   "merged",
+   "Karawal Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22932396",
+    "011-22932232",
+    "8750870728"
+   ]
+  ],
+  [
+   "merged",
+   "Khajuri Khas",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22962735",
+    "011-22195181",
+    "8750870727"
+   ]
+  ],
+  [
+   "merged",
+   "Nand Nagri",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22583307",
+    "8750870733",
+    "011-22585985"
+   ]
+  ],
+  [
+   "merged",
+   "Nand Nagri",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22583307",
+    "8750870733"
+   ]
+  ],
+  [
+   "merged",
+   "Seelampur",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870721",
+    "011-22562989",
+    "011-22562035"
+   ]
+  ],
+  [
+   "merged",
+   "Seelampur",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870721"
+   ]
+  ],
+  [
+   "merged",
+   "Sonia Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "7065030399",
+    "8750870729",
+    "8929005873"
+   ]
+  ],
+  [
+   "merged",
+   "Welcome",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22828277",
+    "011-22826808",
+    "8750870731",
+    "8750870726"
+   ]
+  ],
+  [
+   "merged",
+   "Welcome",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22828277",
+    "011-22826808",
+    "8750870731"
+   ]
+  ],
+  [
+   "merged",
+   "Jyoti Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22810525",
+    "011-22810524",
+    "8750870726",
+    "8750870731"
+   ]
+  ],
+  [
+   "merged",
+   "Bhajanpura",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22560741",
+    "011-22561071",
+    "8750870730"
+   ]
+  ],
+  [
+   "merged",
+   "Bhajanpura",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22560741",
+    "011-22561071",
+    "8750870730"
+   ]
+  ],
+  [
+   "merged",
+   "Dayalpur",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870725",
+    "011-22800215",
+    "011-22800216"
+   ]
+  ],
+  [
+   "merged",
+   "Gokulpuri",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870724",
+    "011-22810531",
+    "011-22810485"
+   ]
+  ],
+  [
+   "merged",
+   "Gokulpuri",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870724"
+   ]
+  ],
+  [
+   "merged",
+   "New Usmanpur",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "8750870722",
+    "011-22172410",
+    "011-22175468"
+   ]
+  ],
+  [
+   "merged",
+   "Jafrabad",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22560191",
+    "011-22170773",
+    "8750870732"
+   ]
+  ],
+  [
+   "merged",
+   "Rani Bagh",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27015329",
+    "011-27010525",
+    "011-27020740",
+    "011-27020742",
+    "7065036121"
+   ]
+  ],
+  [
+   "merged",
+   "Sultan Puri",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-25472166",
+    "011-25472410",
+    "011-25961628",
+    "011-25181977",
+    "7065036134"
+   ]
+  ],
+  [
+   "merged",
+   "Nangloi",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25947225",
+    "011-25949470",
+    "011-25949570",
+    "011-25944700",
+    "7065036127"
+   ]
+  ],
+  [
+   "merged",
+   "Mangol Puri",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27922186",
+    "011-27921168",
+    "011-27925427",
+    "7065036122"
+   ]
+  ],
+  [
+   "merged",
+   "Narela",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-27280435",
+    "7065036323"
+   ]
+  ],
+  [
+   "merged",
+   "Alipur",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   []
+  ],
+  [
+   "merged",
+   "Kanjhawala",
+   "delhi.x6-extra.json",
+   "Delhi|North West",
+   [
+    "011-25951486",
+    "011-25952485",
+    "011-25952585",
+    "8750870324"
+   ]
+  ],
+  [
+   "merged",
+   "Krishna Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22526665",
+    "7065036025"
+   ]
+  ],
+  [
+   "merged",
+   "Seema Puri",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22599394",
+    "011-22599395",
+    "7065036030"
+   ]
+  ],
+  [
+   "merged",
+   "Seema Puri",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22599394",
+    "011-22599395",
+    "7065036030"
+   ]
+  ],
+  [
+   "merged",
+   "Vivek Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22146040",
+    "011-22163403",
+    "7065036021"
+   ]
+  ],
+  [
+   "merged",
+   "Anand Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-21210296",
+    "011-21210294",
+    "7065036022"
+   ]
+  ],
+  [
+   "merged",
+   "Geeta Colony",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22506665",
+    "011-22508164",
+    "7065036026"
+   ]
+  ],
+  [
+   "merged",
+   "Gandhi Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|East",
+   [
+    "011-22072761",
+    "7065036024"
+   ]
+  ],
+  [
+   "merged",
+   "G.T.B. Enclave",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22137444",
+    "011-22580947",
+    "011-22899013",
+    "7065036031"
+   ]
+  ],
+  [
+   "merged",
+   "Mansarovar Park",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22599374",
+    "011-22599373",
+    "7065036029"
+   ]
+  ],
+  [
+   "merged",
+   "Mansarovar Park",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22599374",
+    "011-22599373",
+    "7065036029"
+   ]
+  ],
+  [
+   "merged",
+   "Shahdara",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22321787",
+    "011-22322087",
+    "011-22321784",
+    "7065036027"
+   ]
+  ],
+  [
+   "merged",
+   "Shahdara",
+   "delhi.x6-extra.json",
+   "Delhi|North East",
+   [
+    "011-22321787",
+    "011-22322087",
+    "011-22321784",
+    "7065036027"
+   ]
+  ],
+  [
+   "merged",
+   "Mehrauli",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "011-26146133",
+    "7065569294",
+    "8750870824"
+   ]
+  ],
+  [
+   "merged",
+   "Greater Kailash",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7065569301",
+    "6828401431"
+   ]
+  ],
+  [
+   "merged",
+   "Chitranjan Park",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7066569300",
+    "8750870830"
+   ]
+  ],
+  [
+   "merged",
+   "Malviya Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7065569292",
+    "011-26691863",
+    "8750870822"
+   ]
+  ],
+  [
+   "merged",
+   "Hauz Khas",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7065569291",
+    "8750870821"
+   ]
+  ],
+  [
+   "merged",
+   "Kotla Mubarak Pur",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7065569298",
+    "011-24620106",
+    "8750870828"
+   ]
+  ],
+  [
+   "merged",
+   "Lodhi Colony",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7066569299",
+    "011-24617008",
+    "8750870829"
+   ]
+  ],
+  [
+   "merged",
+   "Defence Colony",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "7065569297",
+    "011-26253402",
+    "8750870827"
+   ]
+  ],
+  [
+   "merged",
+   "Okhla (Okhla Industrial Area)",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "011-26816677",
+    "8750871623"
+   ]
+  ],
+  [
+   "merged",
+   "Lajpat Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "011-29832456",
+    "8750870927"
+   ]
+  ],
+  [
+   "merged",
+   "Kalkaji",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   [
+    "011-26430607",
+    "8750870930"
+   ]
+  ],
+  [
+   "merged",
+   "Badarpur",
+   "delhi.x6-extra.json",
+   "Delhi|South",
+   []
+  ],
+  [
+   "merged",
+   "Sagar Pur",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-28522664",
+    "011-28522653",
+    "011-28522654",
+    "011-28522655",
+    "7065036228"
+   ]
+  ],
+  [
+   "merged",
+   "Delhi Cantt",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25693161",
+    "011-25694136",
+    "7065036229"
+   ]
+  ],
+  [
+   "merged",
+   "Delhi Cantt",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25693161",
+    "011-25694136",
+    "7065036229"
+   ]
+  ],
+  [
+   "merged",
+   "Vasant Kunj South",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26139360",
+    "011-26139361",
+    "011-26139362",
+    "7065036225",
+    "9717288003"
+   ]
+  ],
+  [
+   "merged",
+   "Kapashera",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25060098",
+    "011-25066105",
+    "7065036226"
+   ]
+  ],
+  [
+   "merged",
+   "Kishan Garh",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26910085",
+    "011-26510085",
+    "011-26510075",
+    "6828402532",
+    "7065036232",
+    "7065036264"
+   ]
+  ],
+  [
+   "merged",
+   "Sarojini Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-24122165",
+    "011-26882346",
+    "011-24671281",
+    "7065036230"
+   ]
+  ],
+  [
+   "merged",
+   "Sarojini Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-24122165",
+    "011-26882346",
+    "011-24671281",
+    "7065036230"
+   ]
+  ],
+  [
+   "merged",
+   "Safdarjung Enclave",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-24106346",
+    "011-24106345",
+    "7065036231"
+   ]
+  ],
+  [
+   "merged",
+   "R.K. Puram",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26160899",
+    "011-26185222",
+    "7065036222"
+   ]
+  ],
+  [
+   "merged",
+   "R.K. Puram",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26160899",
+    "011-26185222",
+    "7065036222"
+   ]
+  ],
+  [
+   "merged",
+   "South Campus",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26177178",
+    "011-26177179",
+    "7065036223"
+   ]
+  ],
+  [
+   "merged",
+   "Vasant Kunj North",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26892530",
+    "011-26123835",
+    "7065036224"
+   ]
+  ],
+  [
+   "merged",
+   "Vasant Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26152577",
+    "011-20861136",
+    "7065036221"
+   ]
+  ],
+  [
+   "merged",
+   "Vasant Vihar",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-26152577",
+    "011-20861136",
+    "7065036221"
+   ]
+  ],
+  [
+   "merged",
+   "Palam Village",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25365980",
+    "011-25365981",
+    "011-25362243",
+    "7065036227"
+   ]
+  ],
+  [
+   "merged",
+   "Naraina",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25892010",
+    "011-25891181",
+    "8750871122"
+   ]
+  ],
+  [
+   "merged",
+   "Naraina",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25892010",
+    "011-25891181",
+    "8750871122"
+   ]
+  ],
+  [
+   "merged",
+   "Punjabi Bagh",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25225616",
+    "011-25225614",
+    "8750871124"
+   ]
+  ],
+  [
+   "merged",
+   "Punjabi Bagh",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25225616",
+    "011-25225614",
+    "8750871124"
+   ]
+  ],
+  [
+   "merged",
+   "Moti Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25101150",
+    "011-25938880",
+    "8750871125"
+   ]
+  ],
+  [
+   "merged",
+   "Moti Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25101150",
+    "011-25938880",
+    "8750871125"
+   ]
+  ],
+  [
+   "merged",
+   "Kirti Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25438719",
+    "011-25190462",
+    "011-25937273",
+    "8750871126"
+   ]
+  ],
+  [
+   "merged",
+   "Kirti Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25438719",
+    "011-25190462",
+    "011-25937273",
+    "8750871126"
+   ]
+  ],
+  [
+   "merged",
+   "Khyala",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-28335686",
+    "011-28335696",
+    "8750871132"
+   ]
+  ],
+  [
+   "merged",
+   "Rajouri Garden",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25453990",
+    "011-25448885",
+    "8750871127"
+   ]
+  ],
+  [
+   "merged",
+   "Rajouri Garden",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25453990",
+    "011-25448885",
+    "8750871127"
+   ]
+  ],
+  [
+   "merged",
+   "Inder Puri",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-25832201",
+    "011-25832400",
+    "8750871123"
+   ]
+  ],
+  [
+   "merged",
+   "Inder Puri",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25832201",
+    "011-25832400",
+    "8750871123"
+   ]
+  ],
+  [
+   "merged",
+   "Janak Puri",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25551410",
+    "011-25553166",
+    "8750871129"
+   ]
+  ],
+  [
+   "merged",
+   "Janak Puri",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25551410",
+    "011-25553166",
+    "8750871129"
+   ]
+  ],
+  [
+   "merged",
+   "Vikas Puri",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25592600",
+    "011-25551213",
+    "011-44461354",
+    "8750871131"
+   ]
+  ],
+  [
+   "merged",
+   "Vikas Puri",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25592600",
+    "011-25551213",
+    "011-44461354",
+    "8750871131"
+   ]
+  ],
+  [
+   "merged",
+   "Maya Puri",
+   "delhi.x6-extra.json",
+   "Delhi|South West",
+   [
+    "011-28117644",
+    "011-28116097",
+    "8750871121"
+   ]
+  ],
+  [
+   "merged",
+   "Maya Puri",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-28117644",
+    "011-28116097",
+    "8750871121"
+   ]
+  ],
+  [
+   "merged",
+   "Hari Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-28125719",
+    "011-28521251",
+    "011-28122868",
+    "8750871128"
+   ]
+  ],
+  [
+   "merged",
+   "Hari Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-28125719",
+    "011-28521251",
+    "011-28122868",
+    "8750871128"
+   ]
+  ],
+  [
+   "merged",
+   "Tilak Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25407800",
+    "011-25409290",
+    "8750871130"
+   ]
+  ],
+  [
+   "merged",
+   "Tilak Nagar",
+   "delhi.x6-extra.json",
+   "Delhi|West",
+   [
+    "011-25407800",
+    "011-25409290",
+    "8750871130"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber East",
+   "delhi.x8-extra.json",
+   "Delhi|East",
+   [
+    "011-21210508",
+    "011-22231905",
+    "8750870632"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber North-East",
+   "delhi.x8-extra.json",
+   "Delhi|North East",
+   []
+  ],
+  [
+   "cyber",
+   "Cyber Outer",
+   "delhi.x8-extra.json",
+   "Delhi|North West",
+   [
+    "011-27912006"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber Outer North",
+   "delhi.x8-extra.json",
+   "Delhi|Outer North",
+   [
+    "8851014770"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber Rohini",
+   "delhi.x8-extra.json",
+   "Delhi|North West",
+   [
+    "6828402237"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber South (Saket)",
+   "delhi.x8-extra.json",
+   "Delhi|South",
+   [
+    "6828401438"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber South-East",
+   "delhi.x8-extra.json",
+   "Delhi|South East",
+   []
+  ],
+  [
+   "cyber",
+   "Cyber West",
+   "delhi.x8-extra.json",
+   "Delhi|West",
+   [
+    "011-25133432"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber North-West",
+   "delhi.x8-extra.json",
+   "Delhi|Central North",
+   [
+    "011-27111028",
+    "011-27111029",
+    "011-27111027",
+    "8750870232"
+   ]
+  ],
+  [
+   "cyber",
+   "Cyber New Delhi",
+   "delhi.x8-extra.json",
+   "Delhi|New Delhi",
+   [
+    "8010767948"
+   ]
+  ]
+ ],
+ "held_counts": {
+  "printed_for_two_stations": 5,
+  "wrong_length": 3,
+  "truncated_on_page": 1,
+  "printed_for_two_stations (also Janakpuri Metro)": 1,
+  "email_printed_for_two_stations": 1,
+  "no_contact_left_not_added": 1
+ }
+}
