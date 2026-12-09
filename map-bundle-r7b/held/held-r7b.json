@@ -1,0 +1,292 @@
+[
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Jagitial",
+  "n": "Ibrahimpatnam",
+  "number": "8712667297"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Jagitial",
+  "n": "Mallapur",
+  "number": "8712667297"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Jagitial",
+  "n": "Dharmapuri",
+  "number": "8712667289"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Jagitial",
+  "n": "Velgatur",
+  "number": "8712667289"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Jagitial",
+  "n": "Mallial",
+  "number": "8712667293"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Jagitial",
+  "n": "Kodimial",
+  "number": "8712667293"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Karimnagar-1 Town",
+  "number": "8712670761"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Karimnagar-1 Town",
+  "number": "8331940591"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Karimnagar-1 Town",
+  "email": "sho-knr1t-knr@tspolice.gov.in"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Karimnagar-2 Town",
+  "number": "8712670761"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Karimnagar-2 Town",
+  "number": "8331940591"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Karimnagar-2 Town",
+  "email": "sho-knr1t-knr@tspolice.gov.in"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Keshavapatnam",
+  "number": "8331940604"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Karimnagar",
+  "n": "Saidapur",
+  "number": "8331940604"
+ },
+ {
+  "why": "email_typo_on_page",
+  "key": "Telangana|Yadadri Bhuvanagiri",
+  "n": "Mothkur",
+  "email_as_reported": "sho-mykr-ydr@tspolice.gov.in (printed \".gov.on\" — apparent site typo)"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Yadadri Bhuvanagiri",
+  "n": "Gundala",
+  "email": "sho-gdl-ydr@tspolice.gov.in"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Yadadri Bhuvanagiri",
+  "n": "Motakonduru",
+  "email": "sho-gdl-ydr@tspolice.gov.in"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Kamareddy",
+  "n": "Bichkunda",
+  "number": "8712666226"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Kamareddy",
+  "n": "Madnoor",
+  "number": "8712666226"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Suryapet",
+  "n": "Chilkur",
+  "email": "sho-chlk-spt@tspolice.gov.in"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Suryapet",
+  "n": "Ananthagiri",
+  "email": "sho-chlk-spt@tspolice.gov.in"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Nizamabad",
+  "n": "Varni",
+  "number": "8712659786"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Nizamabad",
+  "n": "Women Nizamabad",
+  "number": "8712659786"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Hanumakonda",
+  "n": "Hanamkonda Traffic",
+  "number": "8712685053"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Hanumakonda",
+  "n": "Kazipet Traffic",
+  "number": "8712685053"
+ },
+ {
+  "why": "suspect_number_as_printed",
+  "key": "Telangana|Siddipet",
+  "n": "Siddipet Traffic",
+  "number": "8471266410",
+  "detail": "printed with 847 prefix (other Siddipet numbers are 87126...), likely a site error"
+ },
+ {
+  "why": "suspect_number_as_printed",
+  "key": "Telangana|Siddipet",
+  "n": "Gajwel Traffic",
+  "number": "8471266412",
+  "detail": "printed with 847 prefix (other Siddipet numbers are 87126...), likely a site error"
+ },
+ {
+  "why": "email_doubtful_as_printed",
+  "key": "Telangana|Kumuram Bheem Asifabad",
+  "n": "Kerameri",
+  "email_as_reported": "naini.madhukar@gmail.com",
+  "detail": "personal-looking gmail name, not the printed SHO (E Srikanth); held"
+ },
+ {
+  "why": "suspect_number_as_printed",
+  "key": "Telangana|Kumuram Bheem Asifabad",
+  "n": "Rebbena",
+  "number": "9712670532",
+  "detail": "Rebbena officer phone printed 97126...; all other KB Asifabad numbers are 87126705xx, likely a site typo"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Kumuram Bheem Asifabad",
+  "n": "Penchikalpet",
+  "number": "8712670537"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Kumuram Bheem Asifabad",
+  "n": "Penchikalpet",
+  "number": "9177719804"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Kumuram Bheem Asifabad",
+  "n": "Dahegaon",
+  "number": "8712670537"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Kumuram Bheem Asifabad",
+  "n": "Dahegaon",
+  "number": "9177719804"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Medak",
+  "n": "Papannapet",
+  "number": "8712657887"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Medak",
+  "n": "Toopran",
+  "number": "8712657887"
+ },
+ {
+  "why": "wrong_length",
+  "key": "Telangana|Medak",
+  "n": "Ramayampet",
+  "number": "87126557892"
+ },
+ {
+  "why": "email_on_map_for_other_office",
+  "key": "Telangana|Mahabubnagar",
+  "n": "Jadcherla Town",
+  "email": "sho-jdl-mbnr@tspolice.gov.in"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Nirmal",
+  "n": "Bhainsa Rural",
+  "number": "8712659535"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Nirmal",
+  "n": "Narsapur",
+  "number": "8712659518"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Nirmal",
+  "n": "Narsapur",
+  "email": "sho-npur-nrl@tspolice.gov.in"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Nirmal",
+  "n": "Nirmal Rural",
+  "number": "8712659518"
+ },
+ {
+  "why": "email_printed_for_two_stations",
+  "key": "Telangana|Nirmal",
+  "n": "Nirmal Rural",
+  "email": "sho-npur-nrl@tspolice.gov.in"
+ },
+ {
+  "why": "email_doubtful_as_printed",
+  "key": "Telangana|Nirmal",
+  "n": "Sarangapur",
+  "email_as_reported": "sho-spur.add@gamil.com",
+  "detail": "email printed with 'gamil.com' typo; not added"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Nirmal",
+  "n": "Laxmanchanda",
+  "number": "8712659535"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Rajanna Sircilla",
+  "n": "Ellanthakunta",
+  "number": "8712656371"
+ },
+ {
+  "why": "printed_for_two_stations",
+  "key": "Telangana|Rajanna Sircilla",
+  "n": "Musthabad",
+  "number": "8712656371"
+ },
+ {
+  "why": "number_on_map_for_other_office",
+  "key": "Telangana|Jogulamba Gadwal",
+  "n": "Shantinagar",
+  "number": "8712670291",
+  "other": [
+   "Circle Inspector Office, Shanthi Nagar"
+  ]
+ }
+]
