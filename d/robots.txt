@@ -1,0 +1,5 @@
+# NOTE: crawlers read robots.txt only at the HOST ROOT (https://harshshivhare73-glitch.github.io/robots.txt).
+# On a project site (/jdr-data/) this file is informational; submit the sitemap in Search Console instead.
+User-agent: *
+Allow: /
+Sitemap: https://harshshivhare73-glitch.github.io/jdr-data/d/sitemap.xml
