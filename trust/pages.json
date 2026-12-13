@@ -1,0 +1,27 @@
+{
+ "about": {
+  "url": "https://janduniyareport.blogspot.com/p/blog-page_132.html",
+  "title_hi": "हमारे बारे में",
+  "title_en": "About Us"
+ },
+ "contact": {
+  "url": "https://janduniyareport.blogspot.com/p/blog-page_520.html",
+  "title_hi": "संपर्क और संपादक",
+  "title_en": "Contact and Editor"
+ },
+ "corrections": {
+  "url": "https://janduniyareport.blogspot.com/p/blog-page_94.html",
+  "title_hi": "गलती सुधार नीति",
+  "title_en": "Corrections Policy"
+ },
+ "editorial": {
+  "url": "https://janduniyareport.blogspot.com/p/blog-page_51.html",
+  "title_hi": "संपादकीय और AI नीति",
+  "title_en": "Editorial and AI Policy"
+ },
+ "grievance": {
+  "url": "https://janduniyareport.blogspot.com/p/blog-page_172.html",
+  "title_hi": "शिकायत निवारण",
+  "title_en": "Grievance Redressal"
+ }
+}
