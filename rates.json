@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:08+05:30",
+ "generated_at": "2026-12-23T17:26+05:30",
  "items": {
   "usd": {
    "value": 92.79,
@@ -10,13 +10,13 @@
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   "gold": {
-   "g24_10g": 123407,
-   "g22_10g": 113041,
-   "intl_24_10g": 107310,
-   "usd_oz": 3597.07,
+   "g24_10g": 123593,
+   "g22_10g": 113211,
+   "intl_24_10g": 107472,
+   "usd_oz": 3602.5,
    "fx_used": 92.79,
    "as_of": "2026-12-23",
-   "time_ist": "03:08",
+   "time_ist": "17:26",
    "estimate": true,
    "duty": 0.15,
    "gst_extra_pct": 3,
@@ -25,12 +25,12 @@
    "source_url": "https://gold-api.com/"
   },
   "silver": {
-   "kg": 142304,
-   "intl_kg": 123743,
-   "usd_oz": 41.48,
+   "kg": 141949,
+   "intl_kg": 123434,
+   "usd_oz": 41.38,
    "fx_used": 92.79,
    "as_of": "2026-12-23",
-   "time_ist": "03:08",
+   "time_ist": "17:26",
    "estimate": true,
    "duty": 0.15,
    "gst_extra_pct": 3,
