@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:24+05:30",
+ "generated_at": "2026-12-26T02:58+05:30",
  "items": {
   "usd": {
    "value": 92.89,
@@ -15,8 +15,8 @@
    "intl_24_10g": 108618,
    "usd_oz": 3636.99,
    "fx_used": 92.89,
-   "as_of": "2026-12-25",
-   "time_ist": "23:24",
+   "as_of": "2026-12-26",
+   "time_ist": "02:58",
    "estimate": true,
    "duty": 0.15,
    "gst_extra_pct": 3,
@@ -29,8 +29,8 @@
    "intl_kg": 127290,
    "usd_oz": 42.62,
    "fx_used": 92.89,
-   "as_of": "2026-12-25",
-   "time_ist": "23:24",
+   "as_of": "2026-12-26",
+   "time_ist": "02:58",
    "estimate": true,
    "duty": 0.15,
    "gst_extra_pct": 3,
